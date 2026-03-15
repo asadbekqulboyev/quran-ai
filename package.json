@@ -1,0 +1,24 @@
+{
+  "name": "quran-ai",
+  "version": "1.0.0",
+  "description": "Quron AI — Qur'on oyatlarini qidirish va o'qish platformasi (Arabiy + Mansur tarjimasi)",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "nodemon server/app.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

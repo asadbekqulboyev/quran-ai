@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>114 Sura Ro'yxati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="surah-index-page">
+  <div class="surah-index-shell">
+    <div class="surah-index-glow surah-index-glow--right" aria-hidden="true"></div>
+    <div class="surah-index-glow surah-index-glow--left" aria-hidden="true"></div>
+
+    <main class="surah-index-layout">
+      <header class="surah-index-topbar">
+        <div class="surah-index-topbar-main">
+          <a class="surah-back" href="index.html" aria-label="Chatga qaytish">
+            <span class="surah-back__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 7L5 12L10 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19 12H5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span>Chatga qaytish</span>
+          </a>
+          <div class="surah-index-logo" aria-label="Qur'oni Karim logosi">
+            <span class="surah-index-logo__mark" aria-hidden="true">۞</span>
+            <div>
+              <h1>Qur'oni Karim</h1>
+              <p>114 ta sura ro'yxati</p>
+            </div>
+          </div>
+        </div>
+        <section class="surah-index-searchbar" aria-label="Qidiruv vositasi">
+          <input
+            id="surahFilterInput"
+            type="text"
+            class="surah-filter-input"
+            placeholder="Sura nomi yoki raqami bo'yicha qidiring..."
+            autocomplete="off"
+          />
+          <p id="surahFilterMeta" class="surah-filter-meta">Yuklanmoqda...</p>
+        </section>
+      </header>
+
+      <section id="surahIndexList" class="surah-index-list" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <script src="surahs.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Quron AI - Qur'on oyatlarini GPT uslubidagi chat orqali qidiring" />
+  <title>Quron AI Chat</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" aria-label="Navigatsiya">
+      <div class="sidebar__top">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">۞</span>
+          <div>
+            <h1 class="brand__title">Quron AI</h1>
+            <p class="brand__subtitle">Chat qidiruv</p>
+          </div>
+        </div>
+
+        <button class="btn btn--new-chat" type="button">+ New chat</button>
+        <a class="btn btn--sidebar" href="surahs.html">114 sura ro'yxati</a>
+
+        <div class="thread-list" aria-label="Oldingi chatlar">
+          <button class="thread-list__item" type="button">Rahmat haqida oyatlar</button>
+          <button class="thread-list__item" type="button">Sabr mavzusi</button>
+          <button class="thread-list__item" type="button">Allohning rahmati</button>
+        </div>
+      </div>
+
+      <div class="sidebar__meta">
+        <p>Mansur tarjimasi va izohlar bo'yicha qidiruv</p>
+        <p>Lotin va kirill so'rovlari qo'llanadi</p>
+      </div>
+    </aside>
+
+    <main class="chat-main">
+      <header class="chat-header">
+        <div class="chat-header__chip">Quron AI Assistant</div>
+      </header>
+
+      <div class="content-lane">
+        <div class="quick-links" aria-label="Tezkor havolalar">
+          <a class="quick-link" href="surahs.html">Suralar ro'yxati (114)</a>
+        </div>
+
+        <section class="knowledge-spot knowledge-spot--hero hidden" id="knowledgeSpot" aria-label="Kun oyati">
+          <p id="knowledgeLabel" class="knowledge-spot__label">Kun oyati</p>
+          <p id="knowledgeMeta" class="knowledge-spot__meta">Yuklanmoqda...</p>
+          <p id="knowledgeArabic" class="knowledge-spot__ar" dir="rtl" lang="ar"></p>
+          <p id="knowledgeTranslation" class="knowledge-spot__tr"></p>
+        </section>
+
+        <section id="chatFeed" class="chat-feed" aria-live="polite" aria-label="Chat yozishmalar"></section>
+      </div>
+
+      <div class="composer-wrap">
+        <div id="loader" class="loader-row hidden" role="status" aria-live="polite">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span>Javob tayyorlanmoqda...</span>
+        </div>
+
+        <div id="errorBox" class="error-row hidden" role="alert"></div>
+
+        <div class="composer" role="search">
+          <input
+            id="searchInput"
+            class="composer__input"
+            type="text"
+            placeholder="Savolingizni yozing: masalan, rahmat, sabr, taqvo..."
+            autocomplete="off"
+            aria-label="Qidiruv"
+          />
+          <button id="searchBtn" class="btn btn--send" aria-label="Yuborish" title="Yuborish">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 20L21 12L3 4V10L15 12L3 14V20Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

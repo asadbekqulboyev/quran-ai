@@ -750,6 +750,8 @@ input {
   gap: 0.62rem;
   overflow: visible;
   padding-bottom: 0.8rem;
+  align-content: start;
+  align-items: start;
 }
 
 .surah-index-card {

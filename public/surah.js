@@ -17,7 +17,10 @@ function getSurahName(num) {
   return SURA_NAMES[num - 1] || `${num}-sura`;
 }
 
-const API_BASE = window.location.port === "3000" ? "" : "http://localhost:3000";
+const API_BASE =
+  window.location.hostname === "localhost" && window.location.port && window.location.port !== "3000"
+    ? "http://localhost:3000"
+    : "";
 
 const params = new URLSearchParams(window.location.search);
 const sura = Number(params.get("sura") || 0);
